@@ -1,0 +1,1 @@
+Today we made our organization so we can both work on the code, we started our wiki, and we also started the making of our Covid-19 dashboard. 
