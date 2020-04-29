@@ -1,0 +1,1 @@
+Website outline made and data gathered. Milestone 1
