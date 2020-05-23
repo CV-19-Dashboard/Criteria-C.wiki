@@ -1,9 +1,6 @@
-Created website template for dashboard
+**What We Did**
+Today we started and finished creating the template for the COVID-19 dashboard. This means that we made an outline for all the data that we have ascertained to go. For example, it is structured like this: At the top, we have our navbar, below that taking up a medium-sized sliver of the left side is an area where we will rank the top countries for each page and right above the leaderboard there are buttons that will switch between the graph and the map, and finally taking up the majority of the page we have put a big area where the map and the graph will be held. 
 
-New additions:
 
-NavBar
-Page Title
-Map Div
-Statistic Div
-3 Pages
+**Why we did it**
+This structure is very important to create at the start because we can think of different features to implement and we can have an organized place to put them in. I find that organizing it this way helps us coordinate our work more efficiently so we don't go around changing the different structures and messing the other person's work up. Instead we just add our work into an open slot and it doesn't mess up the code.
